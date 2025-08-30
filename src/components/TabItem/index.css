@@ -1,0 +1,43 @@
+/* Write your CSS here */
+.tab-item {
+  list-style-type: none;
+}
+
+.tab-button {
+  background-color: transparent;
+  color: #7b8794;
+  border-bottom: 2px solid #dfe2e5;
+  border-top: none;
+  border-left: none;
+  border-right: none;
+  font-size: 14px;
+  font-family: 'Bree Serif';
+  font-weight: 500;
+  padding-left: 16px;
+  padding-right: 16px;
+  padding-bottom: 4px;
+  outline: none;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px) {
+  .tab-button {
+    font-size: 16px;
+    font-family: 'Bree Serif';
+    padding-bottom: 8px;
+    padding-left: 26px;
+    padding-right: 26px;
+  }
+}
+
+.active {
+  color: #2563eb;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #2563eb;
+}
+
+@media screen and (min-width: 768px) {
+  .active {
+    padding-bottom: 12px;
+  }
+}
